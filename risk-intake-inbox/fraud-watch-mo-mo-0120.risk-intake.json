@@ -3,20 +3,20 @@
   "kind": "risk-intake",
   "intake_id": "fraud-watch:mo:MO-0120",
   "canonical_risk_id": "fraud-watch:mo:MO-0120",
-  "statement": "Synthetic Fraud Watch potential MO MO-0120: Possible Carrier Identity Takeover (ACCOUNT_TAKEOVER, DUPLICATE_ASSET_ID, EQUIPMENT_CARRIER_MISMATCH, HANDOVER_GAP, MANIFEST_CHANGED).",
+  "statement": "Synthetic Fraud Watch potential MO MO-0120: Possible Carrier Identity Takeover (ACCOUNT_TAKEOVER, DUPLICATE_ASSET_ID, EQUIPMENT_CARRIER_MISMATCH, HANDOVER_GAP, MANIFEST_CHANGED, UNEXPECTED_STOP).",
   "source": {
     "system": "Fraud Watch",
     "repository": "Jeevan-0508/fraud-watch",
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0120",
-    "captured_at": "2026-11-29T07:38:10.312Z",
+    "captured_at": "2026-11-29T20:39:18.118Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "56e14252df6517e692a8033ad4925b4f518273403f192fa53d4875937ab6f5e8",
+    "hypothesis_context_sha256": "79eeea1bbe70e893cc0cf11bd7bc71f75c40d91682fbb2baa223d0177684a622",
     "mode_of_operation_id": "FFT-003",
     "likelihood": null,
     "impact": null,
@@ -37,20 +37,21 @@
     "classification": "KNOWN_MO",
     "title": "Possible Carrier Identity Takeover",
     "signature": "EQUIPMENT_CARRIER_MISMATCH+HANDOVER_GAP+MANIFEST_CHANGED",
-    "correlationIndex": 22,
+    "correlationIndex": 7,
     "correlationIndexSemantics": "synthetic_signal_index_not_probability",
-    "confidenceBand": "WATCH",
+    "confidenceBand": "MINIMAL",
     "recurrenceCount": 8,
     "firstObservedAt": 5851952,
     "openedAt": 5857500,
-    "lastObservedAt": 5896800,
+    "lastObservedAt": 5917200,
     "relatedPatternId": "FFT-003",
     "signalTypes": [
       "ACCOUNT_TAKEOVER",
       "DUPLICATE_ASSET_ID",
       "EQUIPMENT_CARRIER_MISMATCH",
       "HANDOVER_GAP",
-      "MANIFEST_CHANGED"
+      "MANIFEST_CHANGED",
+      "UNEXPECTED_STOP"
     ],
     "entityIds": {
       "truck_id": "TRU-001",
@@ -79,6 +80,10 @@
       {
         "at": 5896800,
         "signalType": "ACCOUNT_TAKEOVER"
+      },
+      {
+        "at": 5915700,
+        "signalType": "UNEXPECTED_STOP"
       }
     ],
     "signals": [
@@ -121,6 +126,14 @@
         "at": 5896800,
         "facilityId": null,
         "facilityName": null
+      },
+      {
+        "signalType": "UNEXPECTED_STOP",
+        "contribution": 0.6,
+        "reliability": 0.6,
+        "at": 5915700,
+        "facilityId": null,
+        "facilityName": null
       }
     ],
     "sites": [
@@ -130,7 +143,7 @@
         "signalCount": 1
       }
     ],
-    "unsitedSignalCount": 4,
+    "unsitedSignalCount": 5,
     "siteSpread": "PARTLY_UNSITED",
     "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
     "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",

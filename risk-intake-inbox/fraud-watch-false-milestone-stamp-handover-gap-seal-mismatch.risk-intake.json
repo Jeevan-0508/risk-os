@@ -1,0 +1,75 @@
+{
+  "schema_version": "risk-intake.v1",
+  "kind": "risk-intake",
+  "intake_id": "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+SEAL_MISMATCH",
+  "canonical_risk_id": "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+SEAL_MISMATCH",
+  "statement": "Synthetic Fraud Watch candidate hypothesis fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+SEAL_MISMATCH (FALSE_MILESTONE_STAMP, HANDOVER_GAP, SEAL_MISMATCH).",
+  "source": {
+    "system": "Fraud Watch",
+    "repository": "Jeevan-0508/fraud-watch",
+    "revision": null,
+    "uri": "https://github.com/Jeevan-0508/fraud-watch",
+    "identity": "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+SEAL_MISMATCH",
+    "captured_at": "2026-11-29T20:39:18.118Z",
+    "data_class": "synthetic_simulation"
+  },
+  "claim": {
+    "evidence_ids": [],
+    "contradicting_evidence_ids": [],
+    "hypothesis_context_sha256": "790a363574aae0388202b41a289ef20a20de87305dd2dd067c7e621a368a636c",
+    "mode_of_operation_id": "FFT-004",
+    "likelihood": null,
+    "impact": null,
+    "financial_impact": null,
+    "owner_id": null,
+    "control_effectiveness": null,
+    "confidence": null
+  },
+  "lifecycle": {
+    "state": "hypothesis",
+    "authority": "synthetic"
+  },
+  "idempotency_key": "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+SEAL_MISMATCH",
+  "synthetic_context": {
+    "kind": "fraud-watch-candidate.v1",
+    "disclaimer": "Synthetic simulation context only. This candidate groups simulator observations; it is not real-world evidence, a probability, a finding, or an accepted risk.",
+    "status": null,
+    "classification": null,
+    "title": null,
+    "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP+SEAL_MISMATCH",
+    "correlationIndex": null,
+    "correlationIndexSemantics": "synthetic_signal_index_not_probability",
+    "confidenceBand": null,
+    "recurrenceCount": null,
+    "firstObservedAt": 4400100,
+    "openedAt": 5905200,
+    "lastObservedAt": null,
+    "relatedPatternId": null,
+    "signalTypes": [
+      "FALSE_MILESTONE_STAMP",
+      "HANDOVER_GAP",
+      "SEAL_MISMATCH"
+    ],
+    "entityIds": {},
+    "timeline": [
+      {
+        "at": 5905200,
+        "signalType": "FALSE_MILESTONE_STAMP + HANDOVER_GAP + SEAL_MISMATCH"
+      },
+      {
+        "at": 5905200,
+        "signalType": "FALSE_MILESTONE_STAMP + HANDOVER_GAP + SEAL_MISMATCH"
+      }
+    ],
+    "signals": [],
+    "sites": [],
+    "unsitedSignalCount": null,
+    "siteSpread": null,
+    "classificationReason": null,
+    "classificationReasonNote": null,
+    "relatedPatterns": [],
+    "resemblanceNotes": [],
+    "legitimateExplanations": [],
+    "countermeasures": []
+  }
+}
