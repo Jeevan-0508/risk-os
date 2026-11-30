@@ -3,20 +3,20 @@
   "kind": "risk-intake",
   "intake_id": "fraud-watch:mo:MO-0121",
   "canonical_risk_id": "fraud-watch:mo:MO-0121",
-  "statement": "Synthetic Fraud Watch potential MO MO-0121: Possible GPS Spoofing and Telematics Manipulation (DUPLICATE_ASSET_ID, FALSE_MILESTONE_STAMP, HANDOVER_GAP, SEAL_MISMATCH).",
+  "statement": "Synthetic Fraud Watch potential MO MO-0121: Possible GPS Spoofing and Telematics Manipulation (DUPLICATE_ASSET_ID, FALSE_MILESTONE_STAMP, HANDOVER_GAP, SEAL_MISMATCH, UNEXPECTED_STOP).",
   "source": {
     "system": "Fraud Watch",
     "repository": "Jeevan-0508/fraud-watch",
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0121",
-    "captured_at": "2026-11-29T20:39:18.118Z",
+    "captured_at": "2026-11-30T08:36:32.778Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "1c7c7bda2e33c4f4c97f0aea340474f2ffd5f861a8fc90797f3b49f864453de4",
+    "hypothesis_context_sha256": "fcd181dcd4ff1899fe664182421f71a431054125f0c7014691860f5f99675c70",
     "mode_of_operation_id": "FFT-008",
     "likelihood": null,
     "impact": null,
@@ -37,19 +37,20 @@
     "classification": "KNOWN_MO",
     "title": "Possible GPS Spoofing and Telematics Manipulation",
     "signature": "DUPLICATE_ASSET_ID+SEAL_MISMATCH",
-    "correlationIndex": 33,
+    "correlationIndex": 27,
     "correlationIndexSemantics": "synthetic_signal_index_not_probability",
     "confidenceBand": "WATCH",
     "recurrenceCount": 5,
     "firstObservedAt": 5904300,
     "openedAt": 5904600,
-    "lastObservedAt": 5940000,
+    "lastObservedAt": 5970300,
     "relatedPatternId": "FFT-008",
     "signalTypes": [
       "DUPLICATE_ASSET_ID",
       "FALSE_MILESTONE_STAMP",
       "HANDOVER_GAP",
-      "SEAL_MISMATCH"
+      "SEAL_MISMATCH",
+      "UNEXPECTED_STOP"
     ],
     "entityIds": {
       "truck_id": "TRU-020",
@@ -74,6 +75,14 @@
       {
         "at": 5935200,
         "signalType": "FALSE_MILESTONE_STAMP"
+      },
+      {
+        "at": 5958600,
+        "signalType": "UNEXPECTED_STOP"
+      },
+      {
+        "at": 5963400,
+        "signalType": "SEAL_MISMATCH"
       }
     ],
     "signals": [
@@ -108,10 +117,26 @@
         "at": 5935200,
         "facilityId": null,
         "facilityName": null
+      },
+      {
+        "signalType": "UNEXPECTED_STOP",
+        "contribution": 0.6,
+        "reliability": 0.6,
+        "at": 5958600,
+        "facilityId": null,
+        "facilityName": null
+      },
+      {
+        "signalType": "SEAL_MISMATCH",
+        "contribution": 2.3,
+        "reliability": 0.75,
+        "at": 5963400,
+        "facilityId": null,
+        "facilityName": null
       }
     ],
     "sites": [],
-    "unsitedSignalCount": 4,
+    "unsitedSignalCount": 6,
     "siteSpread": "UNSITED",
     "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
     "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
