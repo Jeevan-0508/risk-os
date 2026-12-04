@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0129",
-    "captured_at": "2026-12-04T07:59:47.023Z",
+    "captured_at": "2026-12-04T20:56:52.132Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "bbc6bb214d85b6c30b945c9be848b7c95597c4cb4141a208d3e6e149daa9861a",
+    "hypothesis_context_sha256": "21ad5d00689aae4c350201c57fc71e17f2930fbe22e9ce7107aa5b92e470cbf9",
     "mode_of_operation_id": "FFT-003",
     "likelihood": null,
     "impact": null,
@@ -33,17 +33,17 @@
   "synthetic_context": {
     "kind": "fraud-watch-mo.v1",
     "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
-    "status": "NEW",
+    "status": "DISMISSED",
     "classification": "KNOWN_MO",
     "title": "Possible Carrier Identity Takeover",
     "signature": "ACCOUNT_TAKEOVER+FALSE_MILESTONE_STAMP+HANDOVER_GAP",
-    "correlationIndex": 27,
+    "correlationIndex": 13,
     "correlationIndexSemantics": "synthetic_signal_index_not_probability",
-    "confidenceBand": "WATCH",
+    "confidenceBand": "MINIMAL",
     "recurrenceCount": 5,
     "firstObservedAt": 6273000,
     "openedAt": 6274200,
-    "lastObservedAt": 6301800,
+    "lastObservedAt": 6318000,
     "relatedPatternId": "FFT-003",
     "signalTypes": [
       "ACCOUNT_TAKEOVER",
@@ -74,6 +74,14 @@
       {
         "at": 6294900,
         "signalType": "SEAL_MISMATCH"
+      },
+      {
+        "at": 6310913,
+        "signalType": "HANDOVER_GAP"
+      },
+      {
+        "at": 6311100,
+        "signalType": "FALSE_MILESTONE_STAMP"
       }
     ],
     "signals": [
@@ -108,6 +116,22 @@
         "at": 6294900,
         "facilityId": "FAC-009",
         "facilityName": "Inland Depot Sud"
+      },
+      {
+        "signalType": "HANDOVER_GAP",
+        "contribution": 1.1,
+        "reliability": 0.55,
+        "at": 6310913,
+        "facilityId": null,
+        "facilityName": null
+      },
+      {
+        "signalType": "FALSE_MILESTONE_STAMP",
+        "contribution": 1.7,
+        "reliability": 0.55,
+        "at": 6311100,
+        "facilityId": null,
+        "facilityName": null
       }
     ],
     "sites": [
@@ -117,7 +141,7 @@
         "signalCount": 1
       }
     ],
-    "unsitedSignalCount": 3,
+    "unsitedSignalCount": 5,
     "siteSpread": "PARTLY_UNSITED",
     "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
     "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
