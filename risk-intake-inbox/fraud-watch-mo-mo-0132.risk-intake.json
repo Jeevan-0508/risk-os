@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0132",
-    "captured_at": "2026-12-05T07:57:40.495Z",
+    "captured_at": "2026-12-05T20:38:14.664Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "9d6a57cb3d9cd4cbcc0844d915bcdf9fe2d73e0c75589e0ae892a7928b07490e",
+    "hypothesis_context_sha256": "d4010336fb2aab845449176e261780f9877ffa11daf2e993d9ea9848e9a93194",
     "mode_of_operation_id": "FFT-004",
     "likelihood": null,
     "impact": null,
@@ -37,13 +37,13 @@
     "classification": "POTENTIAL_NEW_MO",
     "title": "Possible Fictitious Pickup",
     "signature": "FALSE_MILESTONE_STAMP+GPS_SIGNAL_LOST+HANDOVER_GAP",
-    "correlationIndex": 27,
+    "correlationIndex": 13,
     "correlationIndexSemantics": "synthetic_signal_index_not_probability",
-    "confidenceBand": "WATCH",
+    "confidenceBand": "MINIMAL",
     "recurrenceCount": 3,
     "firstObservedAt": 6353741,
     "openedAt": 6354900,
-    "lastObservedAt": 6393600,
+    "lastObservedAt": 6419400,
     "relatedPatternId": "FFT-004",
     "signalTypes": [
       "FALSE_MILESTONE_STAMP",
@@ -84,6 +84,10 @@
       {
         "at": 6387600,
         "signalType": "SEAL_MISMATCH"
+      },
+      {
+        "at": 6412500,
+        "signalType": "HANDOVER_GAP"
       }
     ],
     "signals": [
@@ -134,6 +138,14 @@
         "at": 6387600,
         "facilityId": null,
         "facilityName": null
+      },
+      {
+        "signalType": "HANDOVER_GAP",
+        "contribution": 1.1,
+        "reliability": 0.55,
+        "at": 6412500,
+        "facilityId": null,
+        "facilityName": null
       }
     ],
     "sites": [
@@ -153,7 +165,7 @@
         "signalCount": 1
       }
     ],
-    "unsitedSignalCount": 2,
+    "unsitedSignalCount": 3,
     "siteSpread": "MULTI_SITE_PARTLY_UNSITED",
     "classificationReason": "TOO_FEW_SIGHTINGS",
     "classificationReasonNote": "seen before but fewer times than the familiarity floor, so the sighting count says nothing either way. Its vocabulary overlap may be wide; on this branch it was not consulted.",
