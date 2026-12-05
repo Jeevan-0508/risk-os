@@ -1,0 +1,75 @@
+{
+  "schema_version": "risk-intake.v1",
+  "kind": "risk-intake",
+  "intake_id": "fraud-watch:ROUTE_DEVIATION+SEAL_MISMATCH",
+  "canonical_risk_id": "fraud-watch:ROUTE_DEVIATION+SEAL_MISMATCH",
+  "statement": "Synthetic Fraud Watch candidate hypothesis fraud-watch:ROUTE_DEVIATION+SEAL_MISMATCH (DUPLICATE_ASSET_ID, ROUTE_DEVIATION, SEAL_MISMATCH).",
+  "source": {
+    "system": "Fraud Watch",
+    "repository": "Jeevan-0508/fraud-watch",
+    "revision": null,
+    "uri": "https://github.com/Jeevan-0508/fraud-watch",
+    "identity": "fraud-watch:ROUTE_DEVIATION+SEAL_MISMATCH",
+    "captured_at": "2026-12-05T07:57:40.495Z",
+    "data_class": "synthetic_simulation"
+  },
+  "claim": {
+    "evidence_ids": [],
+    "contradicting_evidence_ids": [],
+    "hypothesis_context_sha256": "53b64ea16a22ea0954894ea91ec26a27ae5b40de2d94c64a46be641076c96b4c",
+    "mode_of_operation_id": "FFT-008",
+    "likelihood": null,
+    "impact": null,
+    "financial_impact": null,
+    "owner_id": null,
+    "control_effectiveness": null,
+    "confidence": null
+  },
+  "lifecycle": {
+    "state": "hypothesis",
+    "authority": "synthetic"
+  },
+  "idempotency_key": "fraud-watch:ROUTE_DEVIATION+SEAL_MISMATCH",
+  "synthetic_context": {
+    "kind": "fraud-watch-candidate.v1",
+    "disclaimer": "Synthetic simulation context only. This candidate groups simulator observations; it is not real-world evidence, a probability, a finding, or an accepted risk.",
+    "status": null,
+    "classification": null,
+    "title": null,
+    "signature": "ROUTE_DEVIATION+SEAL_MISMATCH",
+    "correlationIndex": null,
+    "correlationIndexSemantics": "synthetic_signal_index_not_probability",
+    "confidenceBand": null,
+    "recurrenceCount": null,
+    "firstObservedAt": 5714100,
+    "openedAt": 6393300,
+    "lastObservedAt": null,
+    "relatedPatternId": null,
+    "signalTypes": [
+      "DUPLICATE_ASSET_ID",
+      "ROUTE_DEVIATION",
+      "SEAL_MISMATCH"
+    ],
+    "entityIds": {},
+    "timeline": [
+      {
+        "at": 6393300,
+        "signalType": "DUPLICATE_ASSET_ID + ROUTE_DEVIATION + SEAL_MISMATCH"
+      },
+      {
+        "at": 6393300,
+        "signalType": "ROUTE_DEVIATION + SEAL_MISMATCH"
+      }
+    ],
+    "signals": [],
+    "sites": [],
+    "unsitedSignalCount": null,
+    "siteSpread": null,
+    "classificationReason": null,
+    "classificationReasonNote": null,
+    "relatedPatterns": [],
+    "resemblanceNotes": [],
+    "legitimateExplanations": [],
+    "countermeasures": []
+  }
+}

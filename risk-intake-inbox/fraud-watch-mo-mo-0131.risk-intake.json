@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0131",
-    "captured_at": "2026-12-04T20:56:52.132Z",
+    "captured_at": "2026-12-05T07:57:40.495Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "65dcfed03a2aa2ce902d430aaafe5ab525b32fd9fc5bd81a087fb2b7a6b43ec9",
+    "hypothesis_context_sha256": "75ed1b3e1d2b7d55beb96b0f7f28916082afa3350b43ea23d94fdce7be2718d4",
     "mode_of_operation_id": "FFT-010",
     "likelihood": null,
     "impact": null,
@@ -33,7 +33,7 @@
   "synthetic_context": {
     "kind": "fraud-watch-mo.v1",
     "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
-    "status": "NEW",
+    "status": "DISMISSED",
     "classification": "KNOWN_MO",
     "title": "Possible Transport Document Fraud",
     "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP+ROUTE_DEVIATION",
@@ -43,7 +43,7 @@
     "recurrenceCount": 5,
     "firstObservedAt": 6341700,
     "openedAt": 6345000,
-    "lastObservedAt": 6350400,
+    "lastObservedAt": 6351900,
     "relatedPatternId": "FFT-010",
     "signalTypes": [
       "FALSE_MILESTONE_STAMP",
