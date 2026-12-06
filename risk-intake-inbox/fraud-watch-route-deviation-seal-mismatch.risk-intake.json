@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "fraud-watch:ROUTE_DEVIATION+SEAL_MISMATCH",
-    "captured_at": "2026-12-06T07:44:24.082Z",
+    "captured_at": "2026-12-06T20:39:37.075Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "de96c691712d4c5cb83073032f05475cfbf652711b5818b9e92c55e52da6068e",
+    "hypothesis_context_sha256": "27e5b2d366b79caff9e79cc4e086b5922d17ea7db65643b384189277b270d8a3",
     "mode_of_operation_id": "FFT-008",
     "likelihood": null,
     "impact": null,

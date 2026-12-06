@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "fraud-watch:FALSE_MILESTONE_STAMP+GPS_SIGNAL_LOST+HANDOVER_GAP",
-    "captured_at": "2026-12-06T07:44:24.082Z",
+    "captured_at": "2026-12-06T20:39:37.075Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "3692dd2ecfc24c9d02068e869759e4161761725b62912548fadf397a3969b512",
+    "hypothesis_context_sha256": "948df044d092a941d31b5794080d78cca172d00a13774bcd85098763c85cbd2a",
     "mode_of_operation_id": "FFT-004",
     "likelihood": null,
     "impact": null,
