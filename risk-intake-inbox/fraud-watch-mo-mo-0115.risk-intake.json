@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0115",
-    "captured_at": "2026-12-05T20:38:14.664Z",
+    "captured_at": "2026-12-06T07:44:24.082Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "adeb7aac053b792ff0f85f04a70537d14402f199cf5b164a8e0f743a24f81034",
+    "hypothesis_context_sha256": "3db0828540b913d867d90017749b68b3359f9c9f9aba29e44fde42758f94fbd4",
     "mode_of_operation_id": "FFT-008",
     "likelihood": null,
     "impact": null,
