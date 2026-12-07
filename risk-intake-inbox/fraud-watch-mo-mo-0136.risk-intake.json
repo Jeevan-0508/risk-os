@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0136",
-    "captured_at": "2026-12-06T20:39:37.075Z",
+    "captured_at": "2026-12-07T08:27:27.266Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "2adbdb0583f2225855f19f8c49a0f969d2407e330a37bdda8d7c6de1f6da108a",
+    "hypothesis_context_sha256": "d50d01384f00b2e6f89330c08169813047ac6311c9ea31391948d45af3c1323d",
     "mode_of_operation_id": "FFT-004",
     "likelihood": null,
     "impact": null,
@@ -33,7 +33,7 @@
   "synthetic_context": {
     "kind": "fraud-watch-mo.v1",
     "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
-    "status": "NEW",
+    "status": "DISMISSED",
     "classification": "KNOWN_MO",
     "title": "Possible Fictitious Pickup",
     "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP+SEAL_MISMATCH",
