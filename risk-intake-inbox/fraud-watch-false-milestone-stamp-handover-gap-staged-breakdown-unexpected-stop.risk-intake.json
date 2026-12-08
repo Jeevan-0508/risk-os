@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+STAGED_BREAKDOWN+UNEXPECTED_STOP",
-    "captured_at": "2026-12-08T02:13:45.916Z",
+    "captured_at": "2026-12-08T18:41:05.639Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "09776a607e75978ecb7786c806e126d3bd03ad30895f265c2d404958ce61f5af",
+    "hypothesis_context_sha256": "d52fb3599c4116da5bd9adc2a0306db7b2d03cfe0d32c0571454e8d9d8f15df7",
     "mode_of_operation_id": "FFT-010",
     "likelihood": null,
     "impact": null,
