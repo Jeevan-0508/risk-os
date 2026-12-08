@@ -3,20 +3,20 @@
   "kind": "risk-intake",
   "intake_id": "fraud-watch:mo:MO-0138",
   "canonical_risk_id": "fraud-watch:mo:MO-0138",
-  "statement": "Synthetic Fraud Watch potential MO MO-0138: Possible Carrier Identity Takeover (EQUIPMENT_CARRIER_MISMATCH, MANIFEST_CHANGED, SEAL_MISMATCH).",
+  "statement": "Synthetic Fraud Watch potential MO MO-0138: Possible Carrier Identity Takeover (DRIVER_CHANGED, EQUIPMENT_CARRIER_MISMATCH, GPS_SIGNAL_LOST, MANIFEST_CHANGED, SEAL_MISMATCH, TRAILER_SWAPPED).",
   "source": {
     "system": "Fraud Watch",
     "repository": "Jeevan-0508/fraud-watch",
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0138",
-    "captured_at": "2026-12-07T08:27:27.266Z",
+    "captured_at": "2026-12-08T02:13:45.916Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "bf0c8ce40a43e6590de659a94451a2964d9f9bd046407b093ebcc879250304a8",
+    "hypothesis_context_sha256": "3f99151d82f6a523b79111eb1286dc85c3eb27e89c589eaaf75da24d62fc39cb",
     "mode_of_operation_id": "FFT-003",
     "likelihood": null,
     "impact": null,
@@ -37,18 +37,21 @@
     "classification": "KNOWN_MO",
     "title": "Possible Carrier Identity Takeover",
     "signature": "EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED+SEAL_MISMATCH",
-    "correlationIndex": 27,
+    "correlationIndex": 14,
     "correlationIndexSemantics": "synthetic_signal_index_not_probability",
-    "confidenceBand": "WATCH",
+    "confidenceBand": "MINIMAL",
     "recurrenceCount": 5,
     "firstObservedAt": 6535857,
     "openedAt": 6536400,
-    "lastObservedAt": 6543300,
+    "lastObservedAt": 6602400,
     "relatedPatternId": "FFT-003",
     "signalTypes": [
+      "DRIVER_CHANGED",
       "EQUIPMENT_CARRIER_MISMATCH",
+      "GPS_SIGNAL_LOST",
       "MANIFEST_CHANGED",
-      "SEAL_MISMATCH"
+      "SEAL_MISMATCH",
+      "TRAILER_SWAPPED"
     ],
     "entityIds": {
       "truck_id": "TRU-011",
@@ -69,6 +72,22 @@
       {
         "at": 6536400,
         "signalType": "SEAL_MISMATCH"
+      },
+      {
+        "at": 6570000,
+        "signalType": "TRAILER_SWAPPED"
+      },
+      {
+        "at": 6573000,
+        "signalType": "DRIVER_CHANGED"
+      },
+      {
+        "at": 6579000,
+        "signalType": "TRAILER_SWAPPED"
+      },
+      {
+        "at": 6600900,
+        "signalType": "GPS_SIGNAL_LOST"
       }
     ],
     "signals": [
@@ -95,11 +114,54 @@
         "at": 6536400,
         "facilityId": null,
         "facilityName": null
+      },
+      {
+        "signalType": "TRAILER_SWAPPED",
+        "contribution": 0.5,
+        "reliability": 0.5,
+        "at": 6570000,
+        "facilityId": "FAC-010",
+        "facilityName": "East Gate"
+      },
+      {
+        "signalType": "DRIVER_CHANGED",
+        "contribution": 0.5,
+        "reliability": 0.5,
+        "at": 6573000,
+        "facilityId": "FAC-002",
+        "facilityName": "South Gate"
+      },
+      {
+        "signalType": "TRAILER_SWAPPED",
+        "contribution": 0.5,
+        "reliability": 0.5,
+        "at": 6579000,
+        "facilityId": null,
+        "facilityName": null
+      },
+      {
+        "signalType": "GPS_SIGNAL_LOST",
+        "contribution": 1.2,
+        "reliability": 0.6,
+        "at": 6600900,
+        "facilityId": null,
+        "facilityName": null
       }
     ],
-    "sites": [],
-    "unsitedSignalCount": 3,
-    "siteSpread": "UNSITED",
+    "sites": [
+      {
+        "facilityId": "FAC-002",
+        "facilityName": "South Gate",
+        "signalCount": 1
+      },
+      {
+        "facilityId": "FAC-010",
+        "facilityName": "East Gate",
+        "signalCount": 1
+      }
+    ],
+    "unsitedSignalCount": 5,
+    "siteSpread": "MULTI_SITE_PARTLY_UNSITED",
     "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
     "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
     "relatedPatterns": [
@@ -116,6 +178,16 @@
         ]
       },
       {
+        "id": "FFT-008",
+        "name": "GPS Spoofing and Telematics Manipulation",
+        "votes": 3,
+        "keywords": [
+          "gps",
+          "spoof",
+          "telemat"
+        ]
+      },
+      {
         "id": "FFT-002",
         "name": "Phantom Carrier",
         "votes": 2,
@@ -123,20 +195,11 @@
           "identity",
           "phantom"
         ]
-      },
-      {
-        "id": "FFT-005",
-        "name": "Systematic Pilferage",
-        "votes": 2,
-        "keywords": [
-          "cargo",
-          "pilferage"
-        ]
       }
     ],
     "resemblanceNotes": [
       "This signal combination has recurred, and shares most vocabulary with Carrier Identity Takeover (5 shared keywords). Recurrence is a fact about this simulation's own history, not about the pattern.",
-      "Shares some vocabulary with: Phantom Carrier, Systematic Pilferage.",
+      "Shares some vocabulary with: GPS Spoofing and Telematics Manipulation, Phantom Carrier.",
       "Nothing here compares the case's signal types against the pattern's documented indicators. Resemblance is a keyword vote over the pattern's name, category and aliases, and a vote count cannot produce a difference. A section headed \"What makes this different\" listing resemblance sentences stated a comparison nobody made."
     ],
     "legitimateExplanations": [
