@@ -1,0 +1,176 @@
+{
+  "schema_version": "risk-intake.v1",
+  "kind": "risk-intake",
+  "intake_id": "fraud-watch:mo:MO-0146",
+  "canonical_risk_id": "fraud-watch:mo:MO-0146",
+  "statement": "Synthetic Fraud Watch potential MO MO-0146: Possible Phantom Carrier (CARRIER_UNRESPONSIVE, SEAL_MISMATCH, TRAILER_SWAPPED).",
+  "source": {
+    "system": "Fraud Watch",
+    "repository": "Jeevan-0508/fraud-watch",
+    "revision": null,
+    "uri": "https://github.com/Jeevan-0508/fraud-watch",
+    "identity": "MO-0146",
+    "captured_at": "2026-12-10T22:59:10.774Z",
+    "data_class": "synthetic_simulation"
+  },
+  "claim": {
+    "evidence_ids": [],
+    "contradicting_evidence_ids": [],
+    "hypothesis_context_sha256": "0f4f35db1009f1ba07cc82e7f78ce46f5c72380f8ef6fb5e17f50c2c0831e2cf",
+    "mode_of_operation_id": "FFT-002",
+    "likelihood": null,
+    "impact": null,
+    "financial_impact": null,
+    "owner_id": null,
+    "control_effectiveness": null,
+    "confidence": null
+  },
+  "lifecycle": {
+    "state": "hypothesis",
+    "authority": "synthetic"
+  },
+  "idempotency_key": "fraud-watch:mo:MO-0146",
+  "synthetic_context": {
+    "kind": "fraud-watch-mo.v1",
+    "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
+    "status": "DISMISSED",
+    "classification": "MO_VARIANT",
+    "title": "Possible Phantom Carrier",
+    "signature": "CARRIER_UNRESPONSIVE+SEAL_MISMATCH+TRAILER_SWAPPED",
+    "correlationIndex": 12,
+    "correlationIndexSemantics": "synthetic_signal_index_not_probability",
+    "confidenceBand": "MINIMAL",
+    "recurrenceCount": 1,
+    "firstObservedAt": 6842100,
+    "openedAt": 6847500,
+    "lastObservedAt": 6858000,
+    "relatedPatternId": "FFT-002",
+    "signalTypes": [
+      "CARRIER_UNRESPONSIVE",
+      "SEAL_MISMATCH",
+      "TRAILER_SWAPPED"
+    ],
+    "entityIds": {
+      "truck_id": "TRU-015",
+      "driver_id": "DRI-017",
+      "trailer_id": "TRA-016",
+      "carrier_id": "CAR-003",
+      "facility_id": null
+    },
+    "timeline": [
+      {
+        "at": 6842100,
+        "signalType": "SEAL_MISMATCH"
+      },
+      {
+        "at": 6846600,
+        "signalType": "TRAILER_SWAPPED"
+      },
+      {
+        "at": 6847500,
+        "signalType": "CARRIER_UNRESPONSIVE"
+      }
+    ],
+    "signals": [
+      {
+        "signalType": "SEAL_MISMATCH",
+        "contribution": 2.3,
+        "reliability": 0.75,
+        "at": 6842100,
+        "facilityId": "FAC-006",
+        "facilityName": "Yard 2 (empties)"
+      },
+      {
+        "signalType": "TRAILER_SWAPPED",
+        "contribution": 0.5,
+        "reliability": 0.5,
+        "at": 6846600,
+        "facilityId": null,
+        "facilityName": null
+      },
+      {
+        "signalType": "CARRIER_UNRESPONSIVE",
+        "contribution": 1,
+        "reliability": 0.5,
+        "at": 6847500,
+        "facilityId": "FAC-002",
+        "facilityName": "South Gate"
+      }
+    ],
+    "sites": [
+      {
+        "facilityId": "FAC-002",
+        "facilityName": "South Gate",
+        "signalCount": 1
+      },
+      {
+        "facilityId": "FAC-006",
+        "facilityName": "Yard 2 (empties)",
+        "signalCount": 1
+      }
+    ],
+    "unsitedSignalCount": 1,
+    "siteSpread": "MULTI_SITE_PARTLY_UNSITED",
+    "classificationReason": "VOCABULARY_SHARED_AT_FIRST_SIGHTING",
+    "classificationReasonNote": "first sighting of this combination, and its vocabulary overlap with the top-ranked pattern is at or above the declared floor.",
+    "relatedPatterns": [
+      {
+        "id": "FFT-002",
+        "name": "Phantom Carrier",
+        "votes": 5,
+        "keywords": [
+          "carrier",
+          "fictitious",
+          "ghost",
+          "non-existent",
+          "phantom"
+        ]
+      },
+      {
+        "id": "FFT-004",
+        "name": "Fictitious Pickup",
+        "votes": 2,
+        "keywords": [
+          "cargo",
+          "fictitious"
+        ]
+      },
+      {
+        "id": "FFT-005",
+        "name": "Systematic Pilferage",
+        "votes": 2,
+        "keywords": [
+          "cargo",
+          "pilferage"
+        ]
+      }
+    ],
+    "resemblanceNotes": [
+      "Shares most vocabulary with Phantom Carrier (5 shared keywords). This exact combination of signal types has not recurred in this simulation.",
+      "Shares some vocabulary with: Fictitious Pickup, Systematic Pilferage.",
+      "Nothing here compares the case's signal types against the pattern's documented indicators. Resemblance is a keyword vote over the pattern's name, category and aliases, and a vote count cannot produce a difference. A section headed \"What makes this different\" listing resemblance sentences stated a comparison nobody made."
+    ],
+    "legitimateExplanations": [
+      {
+        "title": "A newly registered company with no transport history bidding on freight.",
+        "actually": "A genuine new entrant, or a newly incorporated vehicle of an existing operator restructuring its business.",
+        "ruleOut": "Verify operating authority directly with the issuing authority, confirm insurance with the insurer, and confirm that declared equipment exists and is registered to the entity. A real new entrant passes all three; a phantom fails at least one."
+      },
+      {
+        "title": "A shared or serviced office address.",
+        "actually": "Small legitimate hauliers and freight agents commonly use serviced offices while operating from a separate yard.",
+        "ruleOut": "Ask for the operational depot or parking location separately from the registered address, and verify that it exists and is capable of holding the declared fleet."
+      }
+    ],
+    "countermeasures": [
+      {
+        "bucket": "detective",
+        "text": "Automatically flag a first-time counterparty bidding on a load above a defined value threshold for manual release."
+      },
+      {
+        "bucket": "responsive",
+        "text": "Treat a non-contactable carrier holding loaded cargo as a theft in progress and escalate to law enforcement immediately rather than as a service failure."
+      }
+    ]
+  }
+}

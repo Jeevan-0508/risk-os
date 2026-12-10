@@ -3,20 +3,20 @@
   "kind": "risk-intake",
   "intake_id": "fraud-watch:mo:MO-0145",
   "canonical_risk_id": "fraud-watch:mo:MO-0145",
-  "statement": "Synthetic Fraud Watch potential MO MO-0145: Possible Phantom Carrier (CARRIER_UNRESPONSIVE, EQUIPMENT_CARRIER_MISMATCH, MANIFEST_CHANGED).",
+  "statement": "Synthetic Fraud Watch potential MO MO-0145: Possible Phantom Carrier (CARRIER_UNRESPONSIVE, EQUIPMENT_CARRIER_MISMATCH, MANIFEST_CHANGED, SEAL_MISMATCH).",
   "source": {
     "system": "Fraud Watch",
     "repository": "Jeevan-0508/fraud-watch",
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0145",
-    "captured_at": "2026-12-10T03:15:52.452Z",
+    "captured_at": "2026-12-10T22:59:10.774Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "292f135fe02e39230c39a974480933b369dc5b5e5d8283994806c2bf27a77616",
+    "hypothesis_context_sha256": "285ff59ce2874fa3733c01526e911666cabb8b9eca60b1c28d45c86bcfdb3576",
     "mode_of_operation_id": "FFT-002",
     "likelihood": null,
     "impact": null,
@@ -33,22 +33,23 @@
   "synthetic_context": {
     "kind": "fraud-watch-mo.v1",
     "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
-    "status": "NEW",
+    "status": "DISMISSED",
     "classification": "KNOWN_MO",
     "title": "Possible Phantom Carrier",
     "signature": "CARRIER_UNRESPONSIVE+EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED",
-    "correlationIndex": 12,
+    "correlationIndex": 27,
     "correlationIndexSemantics": "synthetic_signal_index_not_probability",
-    "confidenceBand": "MINIMAL",
+    "confidenceBand": "WATCH",
     "recurrenceCount": 5,
     "firstObservedAt": 6813900,
     "openedAt": 6816900,
-    "lastObservedAt": 6824400,
+    "lastObservedAt": 6837900,
     "relatedPatternId": "FFT-002",
     "signalTypes": [
       "CARRIER_UNRESPONSIVE",
       "EQUIPMENT_CARRIER_MISMATCH",
-      "MANIFEST_CHANGED"
+      "MANIFEST_CHANGED",
+      "SEAL_MISMATCH"
     ],
     "entityIds": {
       "truck_id": "TRU-011",
@@ -69,6 +70,10 @@
       {
         "at": 6816900,
         "signalType": "EQUIPMENT_CARRIER_MISMATCH"
+      },
+      {
+        "at": 6831000,
+        "signalType": "SEAL_MISMATCH"
       }
     ],
     "signals": [
@@ -95,6 +100,14 @@
         "at": 6816900,
         "facilityId": "FAC-002",
         "facilityName": "South Gate"
+      },
+      {
+        "signalType": "SEAL_MISMATCH",
+        "contribution": 2.3,
+        "reliability": 0.75,
+        "at": 6831000,
+        "facilityId": null,
+        "facilityName": null
       }
     ],
     "sites": [
@@ -109,8 +122,8 @@
         "signalCount": 1
       }
     ],
-    "unsitedSignalCount": 0,
-    "siteSpread": "MULTI_SITE",
+    "unsitedSignalCount": 1,
+    "siteSpread": "MULTI_SITE_PARTLY_UNSITED",
     "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
     "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
     "relatedPatterns": [
@@ -141,17 +154,18 @@
         ]
       },
       {
-        "id": "FFT-001",
-        "name": "Double Brokering",
-        "votes": 1,
+        "id": "FFT-004",
+        "name": "Fictitious Pickup",
+        "votes": 2,
         "keywords": [
-          "broker"
+          "cargo",
+          "fictitious"
         ]
       }
     ],
     "resemblanceNotes": [
       "This signal combination has recurred, and shares most vocabulary with Phantom Carrier (6 shared keywords). Recurrence is a fact about this simulation's own history, not about the pattern.",
-      "Shares some vocabulary with: Carrier Identity Takeover, Double Brokering.",
+      "Shares some vocabulary with: Carrier Identity Takeover, Fictitious Pickup.",
       "Nothing here compares the case's signal types against the pattern's documented indicators. Resemblance is a keyword vote over the pattern's name, category and aliases, and a vote count cannot produce a difference. A section headed \"What makes this different\" listing resemblance sentences stated a comparison nobody made."
     ],
     "legitimateExplanations": [

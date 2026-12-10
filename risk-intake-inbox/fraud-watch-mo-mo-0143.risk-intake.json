@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0143",
-    "captured_at": "2026-12-10T03:15:52.452Z",
+    "captured_at": "2026-12-10T22:59:10.774Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "52cde01cc2aa1c99c3a9cee64e919adbf077a95e81884ce56d7ff08fc7b1cb90",
+    "hypothesis_context_sha256": "f5d41376740c45e0b054fe2c1d53071a28186f69763403cb5f1a78acb7e9cb13",
     "mode_of_operation_id": "FFT-004",
     "likelihood": null,
     "impact": null,
@@ -33,17 +33,17 @@
   "synthetic_context": {
     "kind": "fraud-watch-mo.v1",
     "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
-    "status": "NEW",
+    "status": "DISMISSED",
     "classification": "MO_VARIANT",
     "title": "Possible Fictitious Pickup",
     "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP+TRAILER_SWAPPED",
-    "correlationIndex": 19,
+    "correlationIndex": 6,
     "correlationIndexSemantics": "synthetic_signal_index_not_probability",
     "confidenceBand": "MINIMAL",
     "recurrenceCount": 1,
     "firstObservedAt": 6804300,
     "openedAt": 6805800,
-    "lastObservedAt": 6825600,
+    "lastObservedAt": 6839100,
     "relatedPatternId": "FFT-004",
     "signalTypes": [
       "FALSE_MILESTONE_STAMP",
@@ -87,6 +87,10 @@
       {
         "at": 6825300,
         "signalType": "STAGED_BREAKDOWN"
+      },
+      {
+        "at": 6832200,
+        "signalType": "TRAILER_SWAPPED"
       }
     ],
     "signals": [
@@ -145,6 +149,14 @@
         "at": 6825300,
         "facilityId": "FAC-002",
         "facilityName": "South Gate"
+      },
+      {
+        "signalType": "TRAILER_SWAPPED",
+        "contribution": 0.5,
+        "reliability": 0.5,
+        "at": 6832200,
+        "facilityId": "FAC-026",
+        "facilityName": "Yard 7 (transit north)"
       }
     ],
     "sites": [
@@ -152,10 +164,15 @@
         "facilityId": "FAC-002",
         "facilityName": "South Gate",
         "signalCount": 3
+      },
+      {
+        "facilityId": "FAC-026",
+        "facilityName": "Yard 7 (transit north)",
+        "signalCount": 1
       }
     ],
     "unsitedSignalCount": 4,
-    "siteSpread": "PARTLY_UNSITED",
+    "siteSpread": "MULTI_SITE_PARTLY_UNSITED",
     "classificationReason": "VOCABULARY_SHARED_AT_FIRST_SIGHTING",
     "classificationReasonNote": "first sighting of this combination, and its vocabulary overlap with the top-ranked pattern is at or above the declared floor.",
     "relatedPatterns": [
