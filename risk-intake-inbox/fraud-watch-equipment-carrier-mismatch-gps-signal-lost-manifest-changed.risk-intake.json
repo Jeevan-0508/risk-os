@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "fraud-watch:EQUIPMENT_CARRIER_MISMATCH+GPS_SIGNAL_LOST+MANIFEST_CHANGED",
-    "captured_at": "2026-12-10T22:59:10.774Z",
+    "captured_at": "2026-12-12T09:42:30.221Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "615fc55e7fc79c19b21f466e731b14485416bf9b7628bd1c1756752a4524eee8",
+    "hypothesis_context_sha256": "9233b3e469512c1075cda3b08c2b92d45bb6416e9dcc91acc23c79ae6faee88a",
     "mode_of_operation_id": "FFT-008",
     "likelihood": null,
     "impact": null,

@@ -3,20 +3,20 @@
   "kind": "risk-intake",
   "intake_id": "fraud-watch:mo:MO-0147",
   "canonical_risk_id": "fraud-watch:mo:MO-0147",
-  "statement": "Synthetic Fraud Watch potential MO MO-0147: Possible Carrier Identity Takeover (EQUIPMENT_CARRIER_MISMATCH, FALSE_MILESTONE_STAMP, HANDOVER_GAP, MANIFEST_CHANGED, TRAILER_SWAPPED).",
+  "statement": "Synthetic Fraud Watch potential MO MO-0147: Possible Carrier Identity Takeover (EQUIPMENT_CARRIER_MISMATCH, FALSE_MILESTONE_STAMP, HANDOVER_GAP, MANIFEST_CHANGED, TRAILER_SWAPPED, UNEXPECTED_STOP).",
   "source": {
     "system": "Fraud Watch",
     "repository": "Jeevan-0508/fraud-watch",
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0147",
-    "captured_at": "2026-12-10T22:59:10.774Z",
+    "captured_at": "2026-12-12T09:42:30.221Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "8ac58fe3875b88c9426ec4fac340654a654f0244a49f3b657c204f6a801b4e4d",
+    "hypothesis_context_sha256": "2461c3621546cc67c8c25e92defc42947c85f40413607ce32802e8a6a6be0ef1",
     "mode_of_operation_id": "FFT-003",
     "likelihood": null,
     "impact": null,
@@ -33,24 +33,25 @@
   "synthetic_context": {
     "kind": "fraud-watch-mo.v1",
     "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
-    "status": "NEW",
+    "status": "DISMISSED",
     "classification": "KNOWN_MO",
     "title": "Possible Carrier Identity Takeover",
     "signature": "EQUIPMENT_CARRIER_MISMATCH+FALSE_MILESTONE_STAMP+HANDOVER_GAP+MANIFEST_CHANGED",
-    "correlationIndex": 19,
+    "correlationIndex": 6,
     "correlationIndexSemantics": "synthetic_signal_index_not_probability",
     "confidenceBand": "MINIMAL",
     "recurrenceCount": 6,
     "firstObservedAt": 6870892,
     "openedAt": 6872700,
-    "lastObservedAt": 6890400,
+    "lastObservedAt": 6906900,
     "relatedPatternId": "FFT-003",
     "signalTypes": [
       "EQUIPMENT_CARRIER_MISMATCH",
       "FALSE_MILESTONE_STAMP",
       "HANDOVER_GAP",
       "MANIFEST_CHANGED",
-      "TRAILER_SWAPPED"
+      "TRAILER_SWAPPED",
+      "UNEXPECTED_STOP"
     ],
     "entityIds": {
       "truck_id": "TRU-001",
@@ -82,6 +83,14 @@
       },
       {
         "at": 6889200,
+        "signalType": "TRAILER_SWAPPED"
+      },
+      {
+        "at": 6898800,
+        "signalType": "UNEXPECTED_STOP"
+      },
+      {
+        "at": 6900000,
         "signalType": "TRAILER_SWAPPED"
       }
     ],
@@ -133,6 +142,22 @@
         "at": 6889200,
         "facilityId": "FAC-016",
         "facilityName": "Inland Depot West"
+      },
+      {
+        "signalType": "UNEXPECTED_STOP",
+        "contribution": 0.6,
+        "reliability": 0.6,
+        "at": 6898800,
+        "facilityId": null,
+        "facilityName": null
+      },
+      {
+        "signalType": "TRAILER_SWAPPED",
+        "contribution": 0.5,
+        "reliability": 0.5,
+        "at": 6900000,
+        "facilityId": "FAC-001",
+        "facilityName": "North Gate"
       }
     ],
     "sites": [
@@ -142,12 +167,17 @@
         "signalCount": 2
       },
       {
+        "facilityId": "FAC-001",
+        "facilityName": "North Gate",
+        "signalCount": 1
+      },
+      {
         "facilityId": "FAC-016",
         "facilityName": "Inland Depot West",
         "signalCount": 1
       }
     ],
-    "unsitedSignalCount": 3,
+    "unsitedSignalCount": 4,
     "siteSpread": "MULTI_SITE_PARTLY_UNSITED",
     "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
     "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
