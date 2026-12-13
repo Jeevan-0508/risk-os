@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "fraud-watch:ACCOUNT_TAKEOVER+FALSE_MILESTONE_STAMP+HANDOVER_GAP",
-    "captured_at": "2026-12-13T04:36:37.323Z",
+    "captured_at": "2026-12-13T21:51:43.434Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "3a6afca27e3ace157b2d083e46c3f57bc74a4a0a05037b87d76e93b0d0c610a0",
+    "hypothesis_context_sha256": "939c0b8d65ca642ed4edd2ba7b667d4b1158a85c0106fe1f01766905916fb84e",
     "mode_of_operation_id": "FFT-003",
     "likelihood": null,
     "impact": null,
