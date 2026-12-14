@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "fraud-watch:ACCOUNT_TAKEOVER+DUPLICATE_ASSET_ID",
-    "captured_at": "2026-12-13T21:51:43.434Z",
+    "captured_at": "2026-12-14T14:24:03.613Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "bb23774236adc6e3bd77601266e365816fcac5b2d498cf579e3d136b5f29d025",
+    "hypothesis_context_sha256": "beff60c54b364ed741a0ae9bf463310d767460b909c9af921fcfa007d69e7842",
     "mode_of_operation_id": "FFT-003",
     "likelihood": null,
     "impact": null,
