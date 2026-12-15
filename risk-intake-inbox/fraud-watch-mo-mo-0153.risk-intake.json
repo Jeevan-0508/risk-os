@@ -1,0 +1,205 @@
+{
+  "schema_version": "risk-intake.v1",
+  "kind": "risk-intake",
+  "intake_id": "fraud-watch:mo:MO-0153",
+  "canonical_risk_id": "fraud-watch:mo:MO-0153",
+  "statement": "Synthetic Fraud Watch potential MO MO-0153: Possible Carrier Identity Takeover (ACCOUNT_TAKEOVER, SEAL_MISMATCH, STAGED_BREAKDOWN, TRAILER_SWAPPED, UNEXPECTED_STOP).",
+  "source": {
+    "system": "Fraud Watch",
+    "repository": "Jeevan-0508/fraud-watch",
+    "revision": null,
+    "uri": "https://github.com/Jeevan-0508/fraud-watch",
+    "identity": "MO-0153",
+    "captured_at": "2026-12-15T14:04:09.534Z",
+    "data_class": "synthetic_simulation"
+  },
+  "claim": {
+    "evidence_ids": [],
+    "contradicting_evidence_ids": [],
+    "hypothesis_context_sha256": "72707de5dbd5afaf8347ebdbe04a8a8cc23626852fe869e817ee313840b456e5",
+    "mode_of_operation_id": "FFT-003",
+    "likelihood": null,
+    "impact": null,
+    "financial_impact": null,
+    "owner_id": null,
+    "control_effectiveness": null,
+    "confidence": null
+  },
+  "lifecycle": {
+    "state": "hypothesis",
+    "authority": "synthetic"
+  },
+  "idempotency_key": "fraud-watch:mo:MO-0153",
+  "synthetic_context": {
+    "kind": "fraud-watch-mo.v1",
+    "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
+    "status": "DISMISSED",
+    "classification": "KNOWN_MO",
+    "title": "Possible Carrier Identity Takeover",
+    "signature": "ACCOUNT_TAKEOVER+SEAL_MISMATCH",
+    "correlationIndex": 12,
+    "correlationIndexSemantics": "synthetic_signal_index_not_probability",
+    "confidenceBand": "MINIMAL",
+    "recurrenceCount": 8,
+    "firstObservedAt": 7233000,
+    "openedAt": 7233600,
+    "lastObservedAt": 7258500,
+    "relatedPatternId": "FFT-003",
+    "signalTypes": [
+      "ACCOUNT_TAKEOVER",
+      "SEAL_MISMATCH",
+      "STAGED_BREAKDOWN",
+      "TRAILER_SWAPPED",
+      "UNEXPECTED_STOP"
+    ],
+    "entityIds": {
+      "truck_id": "TRU-009",
+      "driver_id": "DRI-025",
+      "trailer_id": "TRA-017",
+      "carrier_id": "CAR-007",
+      "facility_id": null
+    },
+    "timeline": [
+      {
+        "at": 7233000,
+        "signalType": "ACCOUNT_TAKEOVER"
+      },
+      {
+        "at": 7233600,
+        "signalType": "SEAL_MISMATCH"
+      },
+      {
+        "at": 7242900,
+        "signalType": "TRAILER_SWAPPED"
+      },
+      {
+        "at": 7253202,
+        "signalType": "UNEXPECTED_STOP"
+      },
+      {
+        "at": 7253400,
+        "signalType": "STAGED_BREAKDOWN"
+      }
+    ],
+    "signals": [
+      {
+        "signalType": "ACCOUNT_TAKEOVER",
+        "contribution": 1.8,
+        "reliability": 0.6,
+        "at": 7233000,
+        "facilityId": null,
+        "facilityName": null
+      },
+      {
+        "signalType": "SEAL_MISMATCH",
+        "contribution": 2.3,
+        "reliability": 0.75,
+        "at": 7233600,
+        "facilityId": null,
+        "facilityName": null
+      },
+      {
+        "signalType": "TRAILER_SWAPPED",
+        "contribution": 0.5,
+        "reliability": 0.5,
+        "at": 7242900,
+        "facilityId": null,
+        "facilityName": null
+      },
+      {
+        "signalType": "UNEXPECTED_STOP",
+        "contribution": 0.6,
+        "reliability": 0.6,
+        "at": 7253202,
+        "facilityId": "FAC-016",
+        "facilityName": "Inland Depot West"
+      },
+      {
+        "signalType": "STAGED_BREAKDOWN",
+        "contribution": 1,
+        "reliability": 0.5,
+        "at": 7253400,
+        "facilityId": "FAC-016",
+        "facilityName": "Inland Depot West"
+      }
+    ],
+    "sites": [
+      {
+        "facilityId": "FAC-016",
+        "facilityName": "Inland Depot West",
+        "signalCount": 2
+      }
+    ],
+    "unsitedSignalCount": 3,
+    "siteSpread": "PARTLY_UNSITED",
+    "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
+    "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
+    "relatedPatterns": [
+      {
+        "id": "FFT-003",
+        "name": "Carrier Identity Takeover",
+        "votes": 5,
+        "keywords": [
+          "hijack",
+          "identity",
+          "impersonation",
+          "operator",
+          "takeover"
+        ]
+      },
+      {
+        "id": "FFT-006",
+        "name": "Unsecured Parking Theft",
+        "votes": 5,
+        "keywords": [
+          "cargo",
+          "curtain",
+          "parking",
+          "roadside",
+          "truck stop"
+        ]
+      },
+      {
+        "id": "FFT-005",
+        "name": "Systematic Pilferage",
+        "votes": 2,
+        "keywords": [
+          "cargo",
+          "pilferage"
+        ]
+      }
+    ],
+    "resemblanceNotes": [
+      "This signal combination has recurred, and shares most vocabulary with Carrier Identity Takeover (5 shared keywords). Recurrence is a fact about this simulation's own history, not about the pattern.",
+      "Shares some vocabulary with: Unsecured Parking Theft, Systematic Pilferage.",
+      "Nothing here compares the case's signal types against the pattern's documented indicators. Resemblance is a keyword vote over the pattern's name, category and aliases, and a vote count cannot produce a difference. A section headed \"What makes this different\" listing resemblance sentences stated a comparison nobody made."
+    ],
+    "legitimateExplanations": [
+      {
+        "title": "Contact details for an existing carrier have changed.",
+        "actually": "Genuine rebranding, domain migration, office relocation, or acquisition.",
+        "ruleOut": "Confirm the change through the pre-existing channel, not the new one, and require confirmation from a known contact. A genuine change survives verification through the old channel; a takeover does not."
+      },
+      {
+        "title": "Bank account name differs from the operator name.",
+        "actually": "Legitimate use of a factoring company or a group treasury account, which is common in road freight.",
+        "ruleOut": "Require a written assignment or factoring agreement, and verify it with the factor directly. Legitimate factoring is documented and verifiable."
+      },
+      {
+        "title": "A primary administrator or account owner changes shortly before a movement.",
+        "actually": "A genuine ownership transfer, staff change, leave cover or managed-service transition.",
+        "ruleOut": "Verify the change through the previously known operator channel, record the effective date and preserve the old-to-new administrator audit trail."
+      }
+    ],
+    "countermeasures": [
+      {
+        "bucket": "detective",
+        "text": "Run automated lookalike-domain detection against the domains of onboarded carriers."
+      },
+      {
+        "bucket": "responsive",
+        "text": "Notify the impersonated operator, which is a victim and will usually cooperate, and which may already hold evidence."
+      }
+    ]
+  }
+}
