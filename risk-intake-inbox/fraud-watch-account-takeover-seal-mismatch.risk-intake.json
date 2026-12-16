@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "fraud-watch:ACCOUNT_TAKEOVER+SEAL_MISMATCH",
-    "captured_at": "2026-12-15T14:04:09.534Z",
+    "captured_at": "2026-12-16T08:39:58.166Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "2148a41af3c875477c76eadcefbb51f16161dfadbccbd17b81987b6e11ddbc12",
+    "hypothesis_context_sha256": "5aead7fc84ebc753218377b90b6e8761435ff22f419f69fd0671c0d9dab055d9",
     "mode_of_operation_id": "FFT-003",
     "likelihood": null,
     "impact": null,
