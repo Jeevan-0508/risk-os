@@ -3,20 +3,20 @@
   "kind": "risk-intake",
   "intake_id": "fraud-watch:mo:MO-0156",
   "canonical_risk_id": "fraud-watch:mo:MO-0156",
-  "statement": "Synthetic Fraud Watch potential MO MO-0156: Possible Carrier Identity Takeover (ACCOUNT_TAKEOVER, EQUIPMENT_CARRIER_MISMATCH, FALSE_MILESTONE_STAMP, HANDOVER_GAP, MANIFEST_CHANGED).",
+  "statement": "Synthetic Fraud Watch potential MO MO-0156: Possible Carrier Identity Takeover (ACCOUNT_TAKEOVER, EQUIPMENT_CARRIER_MISMATCH, FALSE_MILESTONE_STAMP, HANDOVER_GAP, MANIFEST_CHANGED, STAGED_BREAKDOWN, UNEXPECTED_STOP).",
   "source": {
     "system": "Fraud Watch",
     "repository": "Jeevan-0508/fraud-watch",
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0156",
-    "captured_at": "2026-12-19T12:25:22.551Z",
+    "captured_at": "2026-12-19T21:26:31.460Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "59d99472c1f4bc128f8c70d186811fcb57deb33902d750cf0df0a9d9e2497435",
+    "hypothesis_context_sha256": "0f3bab79c5481d36edb7832949fd69f00d2bba258388ed68958644ac0d15f2ed",
     "mode_of_operation_id": "FFT-003",
     "likelihood": null,
     "impact": null,
@@ -37,20 +37,22 @@
     "classification": "KNOWN_MO",
     "title": "Possible Carrier Identity Takeover",
     "signature": "EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED",
-    "correlationIndex": 22,
+    "correlationIndex": 12,
     "correlationIndexSemantics": "synthetic_signal_index_not_probability",
-    "confidenceBand": "WATCH",
+    "confidenceBand": "MINIMAL",
     "recurrenceCount": 9,
     "firstObservedAt": 7557660,
     "openedAt": 7559100,
-    "lastObservedAt": 7598100,
+    "lastObservedAt": 7628700,
     "relatedPatternId": "FFT-003",
     "signalTypes": [
       "ACCOUNT_TAKEOVER",
       "EQUIPMENT_CARRIER_MISMATCH",
       "FALSE_MILESTONE_STAMP",
       "HANDOVER_GAP",
-      "MANIFEST_CHANGED"
+      "MANIFEST_CHANGED",
+      "STAGED_BREAKDOWN",
+      "UNEXPECTED_STOP"
     ],
     "entityIds": {
       "truck_id": "TRU-011",
@@ -83,6 +85,14 @@
       {
         "at": 7591200,
         "signalType": "ACCOUNT_TAKEOVER"
+      },
+      {
+        "at": 7623573,
+        "signalType": "UNEXPECTED_STOP"
+      },
+      {
+        "at": 7623600,
+        "signalType": "STAGED_BREAKDOWN"
       }
     ],
     "signals": [
@@ -133,9 +143,30 @@
         "at": 7591200,
         "facilityId": "FAC-019",
         "facilityName": "East Border Gate"
+      },
+      {
+        "signalType": "UNEXPECTED_STOP",
+        "contribution": 0.6,
+        "reliability": 0.6,
+        "at": 7623573,
+        "facilityId": "FAC-009",
+        "facilityName": "Inland Depot Sud"
+      },
+      {
+        "signalType": "STAGED_BREAKDOWN",
+        "contribution": 1,
+        "reliability": 0.5,
+        "at": 7623600,
+        "facilityId": "FAC-009",
+        "facilityName": "Inland Depot Sud"
       }
     ],
     "sites": [
+      {
+        "facilityId": "FAC-009",
+        "facilityName": "Inland Depot Sud",
+        "signalCount": 2
+      },
       {
         "facilityId": "FAC-018",
         "facilityName": "Central Gate",
