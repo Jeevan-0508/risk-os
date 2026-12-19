@@ -3,20 +3,20 @@
   "kind": "risk-intake",
   "intake_id": "fraud-watch:mo:MO-0156",
   "canonical_risk_id": "fraud-watch:mo:MO-0156",
-  "statement": "Synthetic Fraud Watch potential MO MO-0156: Possible Carrier Identity Takeover (EQUIPMENT_CARRIER_MISMATCH, FALSE_MILESTONE_STAMP, HANDOVER_GAP, MANIFEST_CHANGED).",
+  "statement": "Synthetic Fraud Watch potential MO MO-0156: Possible Carrier Identity Takeover (ACCOUNT_TAKEOVER, EQUIPMENT_CARRIER_MISMATCH, FALSE_MILESTONE_STAMP, HANDOVER_GAP, MANIFEST_CHANGED).",
   "source": {
     "system": "Fraud Watch",
     "repository": "Jeevan-0508/fraud-watch",
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0156",
-    "captured_at": "2026-12-19T05:24:04.823Z",
+    "captured_at": "2026-12-19T12:25:22.551Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "3106321330fc6c40f81f96263c37e2708c2bcd8e957c72146eeb751365ac5f79",
+    "hypothesis_context_sha256": "59d99472c1f4bc128f8c70d186811fcb57deb33902d750cf0df0a9d9e2497435",
     "mode_of_operation_id": "FFT-003",
     "likelihood": null,
     "impact": null,
@@ -37,15 +37,16 @@
     "classification": "KNOWN_MO",
     "title": "Possible Carrier Identity Takeover",
     "signature": "EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED",
-    "correlationIndex": 33,
+    "correlationIndex": 22,
     "correlationIndexSemantics": "synthetic_signal_index_not_probability",
     "confidenceBand": "WATCH",
     "recurrenceCount": 9,
     "firstObservedAt": 7557660,
     "openedAt": 7559100,
-    "lastObservedAt": 7581600,
+    "lastObservedAt": 7598100,
     "relatedPatternId": "FFT-003",
     "signalTypes": [
+      "ACCOUNT_TAKEOVER",
       "EQUIPMENT_CARRIER_MISMATCH",
       "FALSE_MILESTONE_STAMP",
       "HANDOVER_GAP",
@@ -78,6 +79,10 @@
       {
         "at": 7579500,
         "signalType": "FALSE_MILESTONE_STAMP"
+      },
+      {
+        "at": 7591200,
+        "signalType": "ACCOUNT_TAKEOVER"
       }
     ],
     "signals": [
@@ -120,6 +125,14 @@
         "at": 7579500,
         "facilityId": null,
         "facilityName": null
+      },
+      {
+        "signalType": "ACCOUNT_TAKEOVER",
+        "contribution": 1.8,
+        "reliability": 0.6,
+        "at": 7591200,
+        "facilityId": "FAC-019",
+        "facilityName": "East Border Gate"
       }
     ],
     "sites": [
@@ -127,10 +140,15 @@
         "facilityId": "FAC-018",
         "facilityName": "Central Gate",
         "signalCount": 2
+      },
+      {
+        "facilityId": "FAC-019",
+        "facilityName": "East Border Gate",
+        "signalCount": 1
       }
     ],
     "unsitedSignalCount": 3,
-    "siteSpread": "PARTLY_UNSITED",
+    "siteSpread": "MULTI_SITE_PARTLY_UNSITED",
     "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
     "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
     "relatedPatterns": [
