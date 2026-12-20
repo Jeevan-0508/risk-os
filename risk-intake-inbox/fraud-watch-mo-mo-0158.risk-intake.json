@@ -3,20 +3,20 @@
   "kind": "risk-intake",
   "intake_id": "fraud-watch:mo:MO-0158",
   "canonical_risk_id": "fraud-watch:mo:MO-0158",
-  "statement": "Synthetic Fraud Watch potential MO MO-0158: Possible Carrier Identity Takeover (ACCOUNT_TAKEOVER, FALSE_MILESTONE_STAMP, HANDOVER_GAP, MANIFEST_CHANGED, STAGED_BREAKDOWN, UNEXPECTED_STOP).",
+  "statement": "Synthetic Fraud Watch potential MO MO-0158: Possible Carrier Identity Takeover (ACCOUNT_TAKEOVER, FALSE_MILESTONE_STAMP, HANDOVER_GAP, MANIFEST_CHANGED, ROUTE_DEVIATION, STAGED_BREAKDOWN, UNEXPECTED_STOP).",
   "source": {
     "system": "Fraud Watch",
     "repository": "Jeevan-0508/fraud-watch",
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0158",
-    "captured_at": "2026-12-20T12:32:03.749Z",
+    "captured_at": "2026-12-20T21:43:06.983Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "74ca2f01e6a6343e3077f4a55daa5eff0e9fcc21809b13a536b26f018968f18c",
+    "hypothesis_context_sha256": "047f22953b7cd613f3130ba50baddcfda1f5b9fada0456911c9954a98a2b5a50",
     "mode_of_operation_id": "FFT-003",
     "likelihood": null,
     "impact": null,
@@ -37,19 +37,20 @@
     "classification": "KNOWN_MO",
     "title": "Possible Carrier Identity Takeover",
     "signature": "ACCOUNT_TAKEOVER+FALSE_MILESTONE_STAMP+HANDOVER_GAP",
-    "correlationIndex": 12,
+    "correlationIndex": 22,
     "correlationIndexSemantics": "synthetic_signal_index_not_probability",
-    "confidenceBand": "MINIMAL",
+    "confidenceBand": "WATCH",
     "recurrenceCount": 6,
     "firstObservedAt": 7649133,
     "openedAt": 7651500,
-    "lastObservedAt": 7666800,
+    "lastObservedAt": 7720200,
     "relatedPatternId": "FFT-003",
     "signalTypes": [
       "ACCOUNT_TAKEOVER",
       "FALSE_MILESTONE_STAMP",
       "HANDOVER_GAP",
       "MANIFEST_CHANGED",
+      "ROUTE_DEVIATION",
       "STAGED_BREAKDOWN",
       "UNEXPECTED_STOP"
     ],
@@ -84,6 +85,14 @@
       {
         "at": 7661700,
         "signalType": "STAGED_BREAKDOWN"
+      },
+      {
+        "at": 7689900,
+        "signalType": "ROUTE_DEVIATION"
+      },
+      {
+        "at": 7713300,
+        "signalType": "ACCOUNT_TAKEOVER"
       }
     ],
     "signals": [
@@ -134,6 +143,22 @@
         "at": 7661700,
         "facilityId": null,
         "facilityName": null
+      },
+      {
+        "signalType": "ROUTE_DEVIATION",
+        "contribution": 1.4,
+        "reliability": 0.7,
+        "at": 7689900,
+        "facilityId": null,
+        "facilityName": null
+      },
+      {
+        "signalType": "ACCOUNT_TAKEOVER",
+        "contribution": 1.8,
+        "reliability": 0.6,
+        "at": 7713300,
+        "facilityId": null,
+        "facilityName": null
       }
     ],
     "sites": [
@@ -143,7 +168,7 @@
         "signalCount": 2
       }
     ],
-    "unsitedSignalCount": 4,
+    "unsitedSignalCount": 6,
     "siteSpread": "PARTLY_UNSITED",
     "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
     "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
