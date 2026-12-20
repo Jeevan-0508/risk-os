@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "fraud-watch:DUPLICATE_ASSET_ID+SEAL_MISMATCH",
-    "captured_at": "2026-12-19T21:26:31.460Z",
+    "captured_at": "2026-12-20T05:14:11.632Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "3cbd08886717b8c036316fb758d9ca9c28e681fdba94b39375ebf1e7130918dc",
+    "hypothesis_context_sha256": "9c5ec08508c7b818de9dde52fd0fc366190593de240dc35c7cee8df2e4adde84",
     "mode_of_operation_id": "FFT-008",
     "likelihood": null,
     "impact": null,
