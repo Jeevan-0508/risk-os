@@ -1,0 +1,183 @@
+{
+  "schema_version": "risk-intake.v1",
+  "kind": "risk-intake",
+  "intake_id": "fraud-watch:mo:MO-0169",
+  "canonical_risk_id": "fraud-watch:mo:MO-0169",
+  "statement": "Synthetic Fraud Watch potential MO MO-0169: Possible Carrier Identity Takeover (DRIVER_CHANGED, EQUIPMENT_CARRIER_MISMATCH, MANIFEST_CHANGED, UNEXPECTED_STOP).",
+  "source": {
+    "system": "Fraud Watch",
+    "repository": "Jeevan-0508/fraud-watch",
+    "revision": null,
+    "uri": "https://github.com/Jeevan-0508/fraud-watch",
+    "identity": "MO-0169",
+    "captured_at": "2026-12-22T23:15:01.398Z",
+    "data_class": "synthetic_simulation"
+  },
+  "claim": {
+    "evidence_ids": [],
+    "contradicting_evidence_ids": [],
+    "hypothesis_context_sha256": "de0384e385d21451c37c84a6b726687e04da8449006ca681c3e4d835289f09a7",
+    "mode_of_operation_id": "FFT-003",
+    "likelihood": null,
+    "impact": null,
+    "financial_impact": null,
+    "owner_id": null,
+    "control_effectiveness": null,
+    "confidence": null
+  },
+  "lifecycle": {
+    "state": "hypothesis",
+    "authority": "synthetic"
+  },
+  "idempotency_key": "fraud-watch:mo:MO-0169",
+  "synthetic_context": {
+    "kind": "fraud-watch-mo.v1",
+    "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
+    "status": "NEW",
+    "classification": "POTENTIAL_NEW_MO",
+    "title": "Possible Carrier Identity Takeover",
+    "signature": "EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED+UNEXPECTED_STOP",
+    "correlationIndex": 6,
+    "correlationIndexSemantics": "synthetic_signal_index_not_probability",
+    "confidenceBand": "MINIMAL",
+    "recurrenceCount": 3,
+    "firstObservedAt": 7889118,
+    "openedAt": 7891800,
+    "lastObservedAt": 7905600,
+    "relatedPatternId": "FFT-003",
+    "signalTypes": [
+      "DRIVER_CHANGED",
+      "EQUIPMENT_CARRIER_MISMATCH",
+      "MANIFEST_CHANGED",
+      "UNEXPECTED_STOP"
+    ],
+    "entityIds": {
+      "truck_id": "TRU-002",
+      "driver_id": "DRI-012",
+      "trailer_id": "TRA-001",
+      "carrier_id": "CAR-001",
+      "facility_id": null
+    },
+    "timeline": [
+      {
+        "at": 7889118,
+        "signalType": "MANIFEST_CHANGED"
+      },
+      {
+        "at": 7889400,
+        "signalType": "EQUIPMENT_CARRIER_MISMATCH"
+      },
+      {
+        "at": 7891800,
+        "signalType": "UNEXPECTED_STOP"
+      },
+      {
+        "at": 7905300,
+        "signalType": "DRIVER_CHANGED"
+      }
+    ],
+    "signals": [
+      {
+        "signalType": "MANIFEST_CHANGED",
+        "contribution": 1.3,
+        "reliability": 0.65,
+        "at": 7889118,
+        "facilityId": null,
+        "facilityName": null
+      },
+      {
+        "signalType": "EQUIPMENT_CARRIER_MISMATCH",
+        "contribution": 2.1,
+        "reliability": 0.7,
+        "at": 7889400,
+        "facilityId": null,
+        "facilityName": null
+      },
+      {
+        "signalType": "UNEXPECTED_STOP",
+        "contribution": 0.6,
+        "reliability": 0.6,
+        "at": 7891800,
+        "facilityId": null,
+        "facilityName": null
+      },
+      {
+        "signalType": "DRIVER_CHANGED",
+        "contribution": 0.5,
+        "reliability": 0.5,
+        "at": 7905300,
+        "facilityId": null,
+        "facilityName": null
+      }
+    ],
+    "sites": [],
+    "unsitedSignalCount": 4,
+    "siteSpread": "UNSITED",
+    "classificationReason": "TOO_FEW_SIGHTINGS",
+    "classificationReasonNote": "seen before but fewer times than the familiarity floor, so the sighting count says nothing either way. Its vocabulary overlap may be wide; on this branch it was not consulted.",
+    "relatedPatterns": [
+      {
+        "id": "FFT-003",
+        "name": "Carrier Identity Takeover",
+        "votes": 5,
+        "keywords": [
+          "hijack",
+          "identity",
+          "impersonation",
+          "operator",
+          "takeover"
+        ]
+      },
+      {
+        "id": "FFT-002",
+        "name": "Phantom Carrier",
+        "votes": 2,
+        "keywords": [
+          "identity",
+          "phantom"
+        ]
+      },
+      {
+        "id": "FFT-009",
+        "name": "Insider Collusion",
+        "votes": 2,
+        "keywords": [
+          "collusion",
+          "insider"
+        ]
+      }
+    ],
+    "resemblanceNotes": [
+      "Shares most vocabulary with Carrier Identity Takeover (5 shared keywords). This exact combination of signal types has not recurred in this simulation.",
+      "Shares some vocabulary with: Phantom Carrier, Insider Collusion.",
+      "Nothing here compares the case's signal types against the pattern's documented indicators. Resemblance is a keyword vote over the pattern's name, category and aliases, and a vote count cannot produce a difference. A section headed \"What makes this different\" listing resemblance sentences stated a comparison nobody made."
+    ],
+    "legitimateExplanations": [
+      {
+        "title": "Contact details for an existing carrier have changed.",
+        "actually": "Genuine rebranding, domain migration, office relocation, or acquisition.",
+        "ruleOut": "Confirm the change through the pre-existing channel, not the new one, and require confirmation from a known contact. A genuine change survives verification through the old channel; a takeover does not."
+      },
+      {
+        "title": "Bank account name differs from the operator name.",
+        "actually": "Legitimate use of a factoring company or a group treasury account, which is common in road freight.",
+        "ruleOut": "Require a written assignment or factoring agreement, and verify it with the factor directly. Legitimate factoring is documented and verifiable."
+      },
+      {
+        "title": "A primary administrator or account owner changes shortly before a movement.",
+        "actually": "A genuine ownership transfer, staff change, leave cover or managed-service transition.",
+        "ruleOut": "Verify the change through the previously known operator channel, record the effective date and preserve the old-to-new administrator audit trail."
+      }
+    ],
+    "countermeasures": [
+      {
+        "bucket": "detective",
+        "text": "Run automated lookalike-domain detection against the domains of onboarded carriers."
+      },
+      {
+        "bucket": "responsive",
+        "text": "Notify the impersonated operator, which is a victim and will usually cooperate, and which may already hold evidence."
+      }
+    ]
+  }
+}
