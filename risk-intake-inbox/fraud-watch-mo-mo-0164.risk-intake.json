@@ -3,20 +3,20 @@
   "kind": "risk-intake",
   "intake_id": "fraud-watch:mo:MO-0164",
   "canonical_risk_id": "fraud-watch:mo:MO-0164",
-  "statement": "Synthetic Fraud Watch potential MO MO-0164: Possible Carrier Identity Takeover (ACCOUNT_TAKEOVER, SEAL_MISMATCH).",
+  "statement": "Synthetic Fraud Watch potential MO MO-0164: Possible Carrier Identity Takeover (ACCOUNT_TAKEOVER, ROUTE_DEVIATION, SEAL_MISMATCH).",
   "source": {
     "system": "Fraud Watch",
     "repository": "Jeevan-0508/fraud-watch",
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0164",
-    "captured_at": "2026-12-22T00:45:02.231Z",
+    "captured_at": "2026-12-22T14:15:29.396Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "e22ad9832af92a0466703a00325a39b25ab06aaaf303cd203ed10ad6fe2b6083",
+    "hypothesis_context_sha256": "3fa6fac20d59d355543db060e54e77994ba0bf2b8a6e52e27647f3f2bffe3362",
     "mode_of_operation_id": "FFT-003",
     "likelihood": null,
     "impact": null,
@@ -33,20 +33,21 @@
   "synthetic_context": {
     "kind": "fraud-watch-mo.v1",
     "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
-    "status": "NEW",
+    "status": "DISMISSED",
     "classification": "KNOWN_MO",
     "title": "Possible Carrier Identity Takeover",
     "signature": "ACCOUNT_TAKEOVER+SEAL_MISMATCH",
-    "correlationIndex": 22,
+    "correlationIndex": 17,
     "correlationIndexSemantics": "synthetic_signal_index_not_probability",
-    "confidenceBand": "WATCH",
+    "confidenceBand": "MINIMAL",
     "recurrenceCount": 10,
     "firstObservedAt": 7823100,
     "openedAt": 7827300,
-    "lastObservedAt": 7834800,
+    "lastObservedAt": 7853700,
     "relatedPatternId": "FFT-003",
     "signalTypes": [
       "ACCOUNT_TAKEOVER",
+      "ROUTE_DEVIATION",
       "SEAL_MISMATCH"
     ],
     "entityIds": {
@@ -68,6 +69,10 @@
       {
         "at": 7827900,
         "signalType": "ACCOUNT_TAKEOVER"
+      },
+      {
+        "at": 7850400,
+        "signalType": "ROUTE_DEVIATION"
       }
     ],
     "signals": [
@@ -94,6 +99,14 @@
         "at": 7827900,
         "facilityId": null,
         "facilityName": null
+      },
+      {
+        "signalType": "ROUTE_DEVIATION",
+        "contribution": 1.4,
+        "reliability": 0.7,
+        "at": 7850400,
+        "facilityId": null,
+        "facilityName": null
       }
     ],
     "sites": [
@@ -103,7 +116,7 @@
         "signalCount": 1
       }
     ],
-    "unsitedSignalCount": 2,
+    "unsitedSignalCount": 3,
     "siteSpread": "PARTLY_UNSITED",
     "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
     "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
@@ -130,17 +143,18 @@
         ]
       },
       {
-        "id": "FFT-002",
-        "name": "Phantom Carrier",
-        "votes": 1,
+        "id": "FFT-008",
+        "name": "GPS Spoofing and Telematics Manipulation",
+        "votes": 2,
         "keywords": [
-          "identity"
+          "gps",
+          "spoof"
         ]
       }
     ],
     "resemblanceNotes": [
       "This signal combination has recurred, and shares most vocabulary with Carrier Identity Takeover (5 shared keywords). Recurrence is a fact about this simulation's own history, not about the pattern.",
-      "Shares some vocabulary with: Systematic Pilferage, Phantom Carrier.",
+      "Shares some vocabulary with: Systematic Pilferage, GPS Spoofing and Telematics Manipulation.",
       "Nothing here compares the case's signal types against the pattern's documented indicators. Resemblance is a keyword vote over the pattern's name, category and aliases, and a vote count cannot produce a difference. A section headed \"What makes this different\" listing resemblance sentences stated a comparison nobody made."
     ],
     "legitimateExplanations": [
