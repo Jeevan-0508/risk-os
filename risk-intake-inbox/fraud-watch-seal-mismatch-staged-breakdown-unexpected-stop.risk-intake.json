@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "fraud-watch:SEAL_MISMATCH+STAGED_BREAKDOWN+UNEXPECTED_STOP",
-    "captured_at": "2026-12-21T15:40:19.729Z",
+    "captured_at": "2026-12-22T00:45:02.231Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "ed8dc37720a0776ba73dffd90132c71fec2165c49ef45b249a5926244e420a99",
+    "hypothesis_context_sha256": "0175e1faf42bad1592ae46c1c45a7739cadeb79e414c4dc4db34eee569d7bef5",
     "mode_of_operation_id": "FFT-006",
     "likelihood": null,
     "impact": null,
