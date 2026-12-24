@@ -3,20 +3,20 @@
   "kind": "risk-intake",
   "intake_id": "fraud-watch:mo:MO-0170",
   "canonical_risk_id": "fraud-watch:mo:MO-0170",
-  "statement": "Synthetic Fraud Watch potential MO MO-0170: Possible Phantom Carrier (CARRIER_UNRESPONSIVE, EQUIPMENT_CARRIER_MISMATCH, FALSE_MILESTONE_STAMP, HANDOVER_GAP, MANIFEST_CHANGED).",
+  "statement": "Synthetic Fraud Watch potential MO MO-0170: Possible Phantom Carrier (CARRIER_UNRESPONSIVE, EQUIPMENT_CARRIER_MISMATCH, FALSE_MILESTONE_STAMP, HANDOVER_GAP, MANIFEST_CHANGED, UNEXPECTED_STOP).",
   "source": {
     "system": "Fraud Watch",
     "repository": "Jeevan-0508/fraud-watch",
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0170",
-    "captured_at": "2026-12-24T06:18:02.079Z",
+    "captured_at": "2026-12-24T18:52:36.573Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "b7715c6be268281a170642bfcd19434c84d4f5581034f0a1bedf5de9a366a15e",
+    "hypothesis_context_sha256": "30e28f18ce1e36f76f61a40d2d409e8ae6380443d16cdac3bc461cd2b826c249",
     "mode_of_operation_id": "FFT-002",
     "likelihood": null,
     "impact": null,
@@ -33,24 +33,25 @@
   "synthetic_context": {
     "kind": "fraud-watch-mo.v1",
     "disclaimer": "Synthetic simulation context only. These fields describe the simulator record and taxonomy context; they are not real-world evidence, a probability, a finding, or an accepted risk.",
-    "status": "NEW",
+    "status": "DISMISSED",
     "classification": "KNOWN_MO",
     "title": "Possible Phantom Carrier",
     "signature": "FALSE_MILESTONE_STAMP+HANDOVER_GAP+MANIFEST_CHANGED",
-    "correlationIndex": 13,
+    "correlationIndex": 7,
     "correlationIndexSemantics": "synthetic_signal_index_not_probability",
     "confidenceBand": "MINIMAL",
     "recurrenceCount": 4,
     "firstObservedAt": 7996370,
     "openedAt": 7998900,
-    "lastObservedAt": 8013600,
+    "lastObservedAt": 8025000,
     "relatedPatternId": "FFT-002",
     "signalTypes": [
       "CARRIER_UNRESPONSIVE",
       "EQUIPMENT_CARRIER_MISMATCH",
       "FALSE_MILESTONE_STAMP",
       "HANDOVER_GAP",
-      "MANIFEST_CHANGED"
+      "MANIFEST_CHANGED",
+      "UNEXPECTED_STOP"
     ],
     "entityIds": {
       "truck_id": "TRU-003",
@@ -87,6 +88,10 @@
       {
         "at": 8008500,
         "signalType": "HANDOVER_GAP"
+      },
+      {
+        "at": 8023500,
+        "signalType": "UNEXPECTED_STOP"
       }
     ],
     "signals": [
@@ -145,6 +150,14 @@
         "at": 8008500,
         "facilityId": null,
         "facilityName": null
+      },
+      {
+        "signalType": "UNEXPECTED_STOP",
+        "contribution": 0.6,
+        "reliability": 0.6,
+        "at": 8023500,
+        "facilityId": null,
+        "facilityName": null
       }
     ],
     "sites": [
@@ -154,7 +167,7 @@
         "signalCount": 2
       }
     ],
-    "unsitedSignalCount": 5,
+    "unsitedSignalCount": 6,
     "siteSpread": "PARTLY_UNSITED",
     "classificationReason": "SIGHTINGS_AT_OR_ABOVE_FLOOR",
     "classificationReasonNote": "this combination has recurred at or above the familiarity floor in this run. Familiar, which is not the same as understood.",
