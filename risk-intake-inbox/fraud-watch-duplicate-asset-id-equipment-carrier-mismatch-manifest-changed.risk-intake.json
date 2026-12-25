@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "fraud-watch:DUPLICATE_ASSET_ID+EQUIPMENT_CARRIER_MISMATCH+MANIFEST_CHANGED",
-    "captured_at": "2026-12-24T18:52:36.573Z",
+    "captured_at": "2026-12-25T06:19:31.367Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "6bd855b96cdf0b6762b984bda1840de876f5ddb1d9ee54aac4101ea7ce190de8",
+    "hypothesis_context_sha256": "b887364d2325db745c6435f2a4f320b5682bcd071aea5f8c532f30bd7f3d7006",
     "mode_of_operation_id": "FFT-002",
     "likelihood": null,
     "impact": null,
