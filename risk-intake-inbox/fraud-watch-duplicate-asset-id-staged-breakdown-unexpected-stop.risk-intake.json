@@ -1,0 +1,77 @@
+{
+  "schema_version": "risk-intake.v1",
+  "kind": "risk-intake",
+  "intake_id": "fraud-watch:DUPLICATE_ASSET_ID+STAGED_BREAKDOWN+UNEXPECTED_STOP",
+  "canonical_risk_id": "fraud-watch:DUPLICATE_ASSET_ID+STAGED_BREAKDOWN+UNEXPECTED_STOP",
+  "statement": "Synthetic Fraud Watch candidate hypothesis fraud-watch:DUPLICATE_ASSET_ID+STAGED_BREAKDOWN+UNEXPECTED_STOP (DUPLICATE_ASSET_ID, FALSE_MILESTONE_STAMP, HANDOVER_GAP, STAGED_BREAKDOWN, UNEXPECTED_STOP).",
+  "source": {
+    "system": "Fraud Watch",
+    "repository": "Jeevan-0508/fraud-watch",
+    "revision": null,
+    "uri": "https://github.com/Jeevan-0508/fraud-watch",
+    "identity": "fraud-watch:DUPLICATE_ASSET_ID+STAGED_BREAKDOWN+UNEXPECTED_STOP",
+    "captured_at": "2026-12-26T13:21:08.301Z",
+    "data_class": "synthetic_simulation"
+  },
+  "claim": {
+    "evidence_ids": [],
+    "contradicting_evidence_ids": [],
+    "hypothesis_context_sha256": "3e7f3e12b7aa849527d45aee5163eeac5c27244aedfd57f9cb746a6a694b276d",
+    "mode_of_operation_id": "FFT-008",
+    "likelihood": null,
+    "impact": null,
+    "financial_impact": null,
+    "owner_id": null,
+    "control_effectiveness": null,
+    "confidence": null
+  },
+  "lifecycle": {
+    "state": "hypothesis",
+    "authority": "synthetic"
+  },
+  "idempotency_key": "fraud-watch:DUPLICATE_ASSET_ID+STAGED_BREAKDOWN+UNEXPECTED_STOP",
+  "synthetic_context": {
+    "kind": "fraud-watch-candidate.v1",
+    "disclaimer": "Synthetic simulation context only. This candidate groups simulator observations; it is not real-world evidence, a probability, a finding, or an accepted risk.",
+    "status": null,
+    "classification": null,
+    "title": null,
+    "signature": "DUPLICATE_ASSET_ID+STAGED_BREAKDOWN+UNEXPECTED_STOP",
+    "correlationIndex": null,
+    "correlationIndexSemantics": "synthetic_signal_index_not_probability",
+    "confidenceBand": null,
+    "recurrenceCount": null,
+    "firstObservedAt": 7838400,
+    "openedAt": 8202600,
+    "lastObservedAt": null,
+    "relatedPatternId": null,
+    "signalTypes": [
+      "DUPLICATE_ASSET_ID",
+      "FALSE_MILESTONE_STAMP",
+      "HANDOVER_GAP",
+      "STAGED_BREAKDOWN",
+      "UNEXPECTED_STOP"
+    ],
+    "entityIds": {},
+    "timeline": [
+      {
+        "at": 8202600,
+        "signalType": "DUPLICATE_ASSET_ID + FALSE_MILESTONE_STAMP + HANDOVER_GAP + STAGED_BREAKDOWN + UNEXPECTED_STOP"
+      },
+      {
+        "at": 8202600,
+        "signalType": "DUPLICATE_ASSET_ID + STAGED_BREAKDOWN + UNEXPECTED_STOP"
+      }
+    ],
+    "signals": [],
+    "sites": [],
+    "unsitedSignalCount": null,
+    "siteSpread": null,
+    "classificationReason": null,
+    "classificationReasonNote": null,
+    "relatedPatterns": [],
+    "resemblanceNotes": [],
+    "legitimateExplanations": [],
+    "countermeasures": []
+  }
+}
