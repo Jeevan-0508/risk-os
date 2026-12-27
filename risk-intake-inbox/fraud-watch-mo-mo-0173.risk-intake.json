@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "MO-0173",
-    "captured_at": "2026-12-26T21:58:43.521Z",
+    "captured_at": "2026-12-27T05:56:03.022Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "8a494da998e9f73de84e2fe4072d50515af37c127795d198d86d362acd8c22d6",
+    "hypothesis_context_sha256": "287c5bdfadd44b87688a04c671750d77640df2c3c1051c279894226da760b734",
     "mode_of_operation_id": "FFT-002",
     "likelihood": null,
     "impact": null,
@@ -37,13 +37,13 @@
     "classification": "POTENTIAL_NEW_MO",
     "title": "Possible Phantom Carrier",
     "signature": "DUPLICATE_ASSET_ID+STAGED_BREAKDOWN+UNEXPECTED_STOP",
-    "correlationIndex": 12,
+    "correlationIndex": 23,
     "correlationIndexSemantics": "synthetic_signal_index_not_probability",
-    "confidenceBand": "MINIMAL",
+    "confidenceBand": "WATCH",
     "recurrenceCount": 3,
     "firstObservedAt": 8199300,
     "openedAt": 8202600,
-    "lastObservedAt": 8229600,
+    "lastObservedAt": 8245500,
     "relatedPatternId": "FFT-002",
     "signalTypes": [
       "CARRIER_UNRESPONSIVE",
@@ -74,6 +74,10 @@
       {
         "at": 8229600,
         "signalType": "CARRIER_UNRESPONSIVE"
+      },
+      {
+        "at": 8242200,
+        "signalType": "DUPLICATE_ASSET_ID"
       }
     ],
     "signals": [
@@ -108,6 +112,14 @@
         "at": 8229600,
         "facilityId": "FAC-010",
         "facilityName": "East Gate"
+      },
+      {
+        "signalType": "DUPLICATE_ASSET_ID",
+        "contribution": 2,
+        "reliability": 0.65,
+        "at": 8242200,
+        "facilityId": null,
+        "facilityName": null
       }
     ],
     "sites": [
@@ -117,7 +129,7 @@
         "signalCount": 1
       }
     ],
-    "unsitedSignalCount": 3,
+    "unsitedSignalCount": 4,
     "siteSpread": "PARTLY_UNSITED",
     "classificationReason": "TOO_FEW_SIGHTINGS",
     "classificationReasonNote": "seen before but fewer times than the familiarity floor, so the sighting count says nothing either way. Its vocabulary overlap may be wide; on this branch it was not consulted.",
