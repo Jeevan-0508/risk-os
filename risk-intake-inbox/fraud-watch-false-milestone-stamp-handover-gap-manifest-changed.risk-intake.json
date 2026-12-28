@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "fraud-watch:FALSE_MILESTONE_STAMP+HANDOVER_GAP+MANIFEST_CHANGED",
-    "captured_at": "2026-12-28T06:51:42.365Z",
+    "captured_at": "2026-12-28T22:37:31.134Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "10d05d4a19cfe8a45aad7a3bc1017358db8247c0a8d71df24930402b54731f31",
+    "hypothesis_context_sha256": "daa2632ab2a509be82a55c2c0980171f6710a081dc248e646b09cbebbce0caa9",
     "mode_of_operation_id": "FFT-010",
     "likelihood": null,
     "impact": null,
