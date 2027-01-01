@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "fraud-watch:DUPLICATE_ASSET_ID+STAGED_BREAKDOWN+UNEXPECTED_STOP",
-    "captured_at": "2026-12-31T19:56:46.101Z",
+    "captured_at": "2027-01-01T07:07:50.148Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "0e0aff23772aa0648ee7ad808a2c428438d33e87930c9b443db57a22468fdca7",
+    "hypothesis_context_sha256": "46b350297db9fbb735e17277e78a6c4d8e76e8c004c2340f0fa03c1d43465de3",
     "mode_of_operation_id": "FFT-008",
     "likelihood": null,
     "impact": null,
