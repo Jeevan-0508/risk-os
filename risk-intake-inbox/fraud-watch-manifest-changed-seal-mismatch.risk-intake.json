@@ -10,13 +10,13 @@
     "revision": null,
     "uri": "https://github.com/Jeevan-0508/fraud-watch",
     "identity": "fraud-watch:MANIFEST_CHANGED+SEAL_MISMATCH",
-    "captured_at": "2027-01-02T06:39:20.766Z",
+    "captured_at": "2027-01-02T18:30:37.699Z",
     "data_class": "synthetic_simulation"
   },
   "claim": {
     "evidence_ids": [],
     "contradicting_evidence_ids": [],
-    "hypothesis_context_sha256": "d0039b14334d5db5c3ee6575321e83ed9d1dc69d3e129121932c269757490856",
+    "hypothesis_context_sha256": "a283b3a65832c00e404f902ed818b8af01970bb2c52545b834227c0046462090",
     "mode_of_operation_id": "FFT-002",
     "likelihood": null,
     "impact": null,
